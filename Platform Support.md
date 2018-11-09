@@ -6,6 +6,6 @@
 - [x] [Lakka](http://www.lakka.tv/)
 - [x] [RetroPie](https://retropie.org.uk/)
 
-*For [Lakka](http://www.lakka.tv/) implementation you can follow the **['paint by numbers'](https://github.com/32teeth/Lakka-For-Gaboze-Pocaio)** from [32teeth](https://github.com/32teeth) tutorial*
+*For [Lakka](http://www.lakka.tv/) implementation you can follow the **['paint by numbers'](https://github.com/32teeth/Lakka-For-Gaboze-Pocaio)** tutuorial by [32teeth](https://github.com/32teeth)*
 
 ![Lakka or RetroPie](images/005.jpg)
