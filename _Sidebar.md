@@ -6,3 +6,32 @@
 [[ Features ]]
 
 [[ Platform Support ]]
+
+# Case Modding
+[[ Preperation ]]
+
+[[ Inside Top Half - LCD ]]
+
+[[ Inside Top Half - Supports ]]
+
+[[ Outside Top Half - Extension (USB) ]]
+
+[[ Outside Top Half - Contrast (Brightness) ]]
+
+[[ Inside Bottom Half - Preperation ]]
+
+[[ Inside Bottom Half - Cart Area ]]
+
+[[ Inside Bottom Half - Walls ]]
+
+[[ Inside Bottom Half - Posts ]]
+
+[[ Inside Bottom Half - Notch ]]
+
+[[ Inside Bottom Half - Supports ]]
+
+[[ Outside Bottom Half - Contrast (Brightness) ]]
+
+[[ Test Fit ]]
+
+[[ Success ]]
