@@ -35,3 +35,8 @@
 [[ Test Fit ]]
 
 [[ Success ]]
+
+# Cartridge
+[[ Cut Selection ]]
+
+[[ 3.7v 2000mAh LiPo ]]
