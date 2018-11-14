@@ -1,7 +1,7 @@
 ![Gaboze Pocaio](images/logo.png)
 
 # Assembly
-> Board Inspection
+> Pi Mounting
 
 ![Inspect Top](images/board005.jpg)
 ![Inspect Top](images/board006.jpg)

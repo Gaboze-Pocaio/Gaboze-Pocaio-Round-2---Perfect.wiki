@@ -1,7 +1,7 @@
 ![Gaboze Pocaio](images/logo.png)
 
 # Assembly
-> Screen Test
+> First Boot
 
 ### Releases
 [Retro Pie](https://github.com/32teeth/GabozePocaio-Round2/releases/tag/RetroPie)
