@@ -20,6 +20,8 @@
 
 [[ Button Test ]]
 
+[[ Play It Again ]]
+
 # Case Modding
 [[ Preperation ]]
 
