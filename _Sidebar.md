@@ -7,6 +7,19 @@
 
 [[ Platform Support ]]
 
+# Assembly
+[[ Inspection ]]
+
+[[ Power Test ]]
+
+[[ Pi Mounting ]]
+
+[[ Screen Test ]]
+
+[[ First Boot ]]
+
+[[ Button Test ]]
+
 # Case Modding
 [[ Preperation ]]
 
